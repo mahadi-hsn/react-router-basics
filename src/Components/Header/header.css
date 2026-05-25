@@ -1,0 +1,8 @@
+div > a{
+    margin-right: 50px;
+    text-decoration: none;
+}
+
+div > .active{
+    text-decoration: underline;
+}
